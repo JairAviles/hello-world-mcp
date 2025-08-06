@@ -1,0 +1,3 @@
+# Hello world MCP
+
+This is my first MCP server ever...
